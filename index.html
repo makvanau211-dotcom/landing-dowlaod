@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du Win - Download & Get Bonus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { 
+            background: #0f0c29; 
+            background: linear-gradient(to bottom, #24243e, #302b63, #0f0c29);
+            color: white; 
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo { width: 120px; margin-top: 30px; border-radius: 20px; box-shadow: 0 0 20px rgba(255, 255, 255, 0.2); }
+        
+        .promo-text { margin: 20px 0; }
+        .promo-text h1 { font-size: 28px; font-weight: 900; color: #fff; }
+        .promo-text p { font-size: 18px; color: #ff0055; font-weight: bold; text-shadow: 0 0 10px rgba(255,0,85,0.5); }
+
+        /* Ads Styling */
+        .ad-box {
+            width: 90%;
+            max-width: 400px;
+            background: #111;
+            border: 2px solid #333;
+            margin: 15px 0;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        .ad-box img { width: 40px; }
+        .ad-box span { font-size: 12px; color: #aaa; font-weight: bold; }
+
+        /* Download Button */
+        .download-btn {
+            background: linear-gradient(135deg, #ff0055, #7928ca);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 20px;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(255, 0, 85, 0.3);
+            transition: 0.3s;
+            text-transform: uppercase;
+            margin: 10px 0;
+        }
+        .download-btn:active { transform: scale(0.95); }
+
+        footer { margin-top: auto; padding: 20px; font-size: 10px; color: #555; }
+    </style>
+</head>
+<body>
+
+    <img src="wingo.png" alt="Du Win Logo" class="logo">
+
+    <div class="promo-text">
+        <h1>DU WIN OFFICIAL</h1>
+        <p>DOWNLOAD & GET ₹50 BONUS 🎁</p>
+    </div>
+
+    <div class="ad-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Parimatch_logo.svg/1024px-Parimatch_logo.svg.png" alt="PM">
+        <span>PARIMATCH - WIN BIG TODAY! 🎰</span>
+    </div>
+
+    <button class="download-btn" id="dl-btn">Download Now</button>
+
+    <div class="ad-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Parimatch_logo.svg/1024px-Parimatch_logo.svg.png" alt="PM">
+        <span>#1 BETTING PLATFORM - JOIN NOW! 💰</span>
+    </div>
+
+    <footer>Trusted by 1M+ Users | Safe & Secure</footer>
+
+    <script>
+        let clickCount = 0;
+        const dlBtn = document.getElementById('dl-btn');
+
+        dlBtn.onclick = function() {
+            clickCount++;
+
+            if (clickCount === 1) {
+                // Pehli baar click: PM Betting link khulegi
+                window.open('https://pm-betting.com/', '_blank');
+            } else {
+                // Doosri baar click: APK Download hoga
+                // Yahan apna asli APK link dalo (Google Drive ya Direct Link)
+                window.location.href = "https://your-apk-link.com/game.apk"; 
+            }
+        };
+    </script>
+
+</body>
+</html>
